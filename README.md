@@ -2,6 +2,11 @@
 
 O site foi recontruído em React e, por isso, é mais fácil adicionar conteúdo, sendo apenas preciso escrever nos ficheiros `JSON` inseridos na pasta `data`.
 
+## Pré Requesitos
+- Instalar npm
+- Instalar o vite [`npm install vite`]
+- Instalar o Router [`npm install react-router-dom`]
+
 ## Eventos
 
 Para adicionar um evento, basta adicionar uma entrada no ficheiro `data/events.json`, que segue a seguinte estrutura:
