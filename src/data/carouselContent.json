@@ -1,0 +1,18 @@
+[
+  {
+    "image": "src/assets/nsb/nsb_background.png",
+    "content": "src/assets/nsb/nsb_logo.png",
+    "href": "#projects",
+    "imageAlt": "Nature Strikes Back game art"
+  },
+  {
+    "image": "src/assets/carsim.jpg",
+    "href": "#projects",
+    "imageAlt": "Photo of ISEL CarSim Gathering"
+  },
+  {
+    "image": "src/assets/lgw/lgw.jpg",
+    "href": "#game-jams",
+    "imageAlt": "Player holding a game controller"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "cover": "src/assets/vroom_vroom_banner.png",
+    "title": "Vroom Vroom Jam Gathering",
+    "date": "20/03/2026",
+    "type": "Gathering",
+    "guest": "ISEL CarSim",
+    "location": "ISEL",
+    "isWide": true
+  },
+  {
+    "cover": "src/assets/concept_art_ig.jpg",
+    "title": "Concept Art Aplicada a Videojogos",
+    "date": "06/03/2026",
+    "type": "GameTalk",
+    "guest": "Inês Garcia @ ESELx",
+    "location": "ISEL"
+  },
+  {
+    "cover": "src/assets/git_igs.png",
+    "title": "Desmistificação do Git",
+    "date": "09/05/2025",
+    "type": "GameTalk",
+    "guest": "Duarte Fonseca @ ISEL Game Studios",
+    "location": "ISEL"
+  },
+  {
+    "cover": "src/assets/insta_igs.png",
+    "title": "From Concept to Release",
+    "date": "10/04/2025",
+    "type": "GameTalk",
+    "guest": "Diogo Cardoso @ ImaginationOverflow",
+    "location": "ISEL"
+  }
+
+]

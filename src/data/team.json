@@ -1,0 +1,44 @@
+[
+    {
+        "name": "João Simas",
+        "rolePT": "Presidente",
+        "roleEN": "President",
+        "photo": "src/assets/igs.jpeg",
+        "href": "#"
+    },
+    {
+        "name": "Sofia Salgado",
+        "rolePT": "Vice-Presidente",
+        "roleEN": "Vice President",
+        "photo": "src/assets/igs.jpeg",
+        "href": "#"
+    },
+    {
+        "name": "Duarte Fonseca",
+        "rolePT": "Fundador",
+        "roleEN": "Founder",
+        "photo": "src/assets/team/duartefon.png",
+        "href": "#"
+    },
+    {
+        "name": "Gabriel Teixeira",
+        "rolePT": "Cofundador, Diretor Criativo",
+        "roleEN": "Cofounder, Creative Director",
+        "photo": "src/assets/team/gabrielrt.jpg",
+        "href": "https://gooberw.github.io/portfolio"
+    },
+    {
+        "name": "Tiago Rodrigues",
+        "rolePT": "Cofundador",
+        "roleEN": "Cofounder",
+        "photo": "src/assets/igs.jpeg",
+        "href": "#"
+    },
+    {
+        "name": "Diogo Correia",
+        "rolePT": "Cofundador",
+        "roleEN": "Cofounder",
+        "photo": "src/assets/igs.jpeg",
+        "href": "#"
+    }
+]

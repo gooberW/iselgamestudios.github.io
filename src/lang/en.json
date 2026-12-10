@@ -1,0 +1,41 @@
+{
+    "sections": {
+        "events": "Events",
+        "projects": "Projects",
+        "gameJams": "Game Jams",
+        "aboutUs": "About Us",
+        "noJams": "No Jams are currently running.",
+        "previousEvents": "Previous events",
+        "nextEvents": "Next events"
+    },
+    "buttons": {
+        "moreInfo": "More information"
+    },
+    "footer": {
+        "resources": "Resources",
+        "internalReg": "Internal Regulation (PT)",
+        "socials": "Socials",
+        "contactUs": "Contact Us",
+        "joinUs": "Join Us!",
+        "joinText": "We're always looking for new members, so, if you're a university student and want to join us, all you need to do is fill out the form by clicking the button below!"
+    },
+    "controls": {
+        "lightTheme": "Switch to light theme",
+        "darkTheme": "Switch to dark theme"
+    },
+    "status": {
+        "expired": "Expired"
+    },
+    "aboutPage": {
+        "weAre": "We are",
+        "intro": "ISEL Game Studios is a club dedicated to video game development, founded in 2025 by second-year students in ISEL's Bachelor's Degree in Computer Engineering and Multimedia (LEIM). We believe making games goes beyond programming, so we bring together students from different fields, such as art and sound, to collaborate and learn together.\n\nOur goal is to provide an environment where members can learn, experiment, and collaborate, regardless of their experience level. Whether you are a programmer, artist, designer, or simply curious about video games, any student at Lisbon Polytechnic Institute (IPL) can join us and take part in our projects and events.\n\nThroughout the year, we organize game jams, workshops, talks, and collaborative projects, helping members develop their skills and gain practical experience in the video game industry.\n\nIf you are interested in making games and working as a team, join us and start creating!",
+        "team":"The Team",
+        "download": "Download assets (.zip)"
+    },
+    "info": {
+        "events": "All events are intended for higher education students. Participation is subject to mandatory prior registration."
+    },
+    "showcase": {
+        "yourGame": "Do you want your game to appear here? Send us a message on Discord!"
+    }
+}

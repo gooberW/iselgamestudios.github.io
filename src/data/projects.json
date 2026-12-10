@@ -1,0 +1,18 @@
+[
+    {
+        "href":"https://masterkun.itch.io/nature-strikes-back/devlog/1423286/nature-strikes-back-demo",
+        "cover":"src/assets/nsb/nsb_banner.jpg",
+        "title":"Nature Strikes Back",
+        "descPT": "Originalmente desenvolvido durante uma game jam, o Nature Strikes Back foi então reconstruído e desenvolvido para ser apresentado na Lisboa Games Week 2025.",
+        "descEN": "Originally developed during a game jam, Nature Strikes Back was then rebuilt and developed further to be presented at Lisbon Games Week 2025.", 
+        "status":"Ongoing"
+    },
+    {
+        "href":"https://isel.pt/noticias/isel-carsim-e-isel-game-studios-desenvolvem-simulador-de-conducao",
+        "cover":"src/assets/carsim.jpg",
+        "title":"ISEL CarSim",
+        "descPT": "Simulador de carro, mantido e atualizado pelos estudantes do ISEL.",
+        "descEN": "Car simulator, managed and updated by ISEL students.",
+        "status":"Ongoing"
+    }
+]
