@@ -1,9 +1,8 @@
 import { useRef, useState, useEffect, useCallback } from 'react'
-import { CircleHelp, ChevronLeftLarge, ChevronRightLarge } from '@coolicons/react'
+import { ChevronLeftLarge, ChevronRightLarge } from '@coolicons/react'
 import Icon from './Icon'
 import EventCard from './EventCard'
 import { useLanguage } from '../controllers/LangController'
-import Tooltip from './InfoIcon'
 import InfoIcon from './InfoIcon'
 
 interface EventItem {

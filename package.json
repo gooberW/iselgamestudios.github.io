@@ -1,16 +1,19 @@
 {
   "name": "isel-game-studios",
-  "private": true,
-  "version": "0.0.0",
+  "homepage": "https://iselgamestudios.github.io",
+  "version": "3.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@coolicons/react": "^5.5.0",
+    "gh-pages": "^6.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7"
