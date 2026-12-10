@@ -1,32 +1,55 @@
-# React + TypeScript + Vite
+# IGS Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+O site foi recontruído em React e, por isso, é mais fácil adicionar conteúdo, sendo apenas preciso escrever nos ficheiros `JSON` inseridos na pasta `data`.
 
-Currently, two official plugins are available:
+## Eventos
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Para adicionar um evento, basta adicionar uma entrada no ficheiro `data/events.json`, que segue a seguinte estrutura:
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
+```
 {
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
+  "cover": "src/assets/vroom_vroom_banner.png",
+  "title": "Vroom Vroom Jam Gathering",
+  "date": "20/03/2026",
+  "type": "Gathering",
+  "guest": "ISEL CarSim",
+  "location": "ISEL",
+  "isWide": true
 }
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Os eventos adicionados são automaticamente marcados como "Expirados" a partir do momento que a data indicada é ultrapassada.
+
+## Projetos
+
+De uma forma semelhante, os projetos são inseridos no ficheiro `data/projects.json`, que segue a seguinte estrutura:
+
+```
+{
+  "href":"https://masterkun.itch.io/nature-strikes-back/devlog/1423286/nature-strikes-back-demo",
+  "cover":"src/assets/nsb/nsb_banner.jpg",
+  "title":"Nature Strikes Back",
+  "descPT": "Originalmente desenvolvido durante uma game jam...",
+  "descEN": "Originally developed during a game jam...", 
+  "status":"Ongoing"
+}
+```
+
+## Showcase
+
+Este espaço serve para dar visibilidade a jogos feitos por membros do núcleo. Os jogos
+são compostos apenas por um `link` e por uma imagem de capa.
+
+## Equipa
+
+Membros da equipa podem ser adicionados no ficheiro `data/team`, que segue a seguinte estrutura:
+
+```
+{
+  "name": "Gabriel Teixeira",
+  "rolePT": "Cofundador, Diretor Criativo",
+  "roleEN": "Cofounder, Creative Director",
+  "photo": "src/assets/team/gabrielrt.jpg",
+  "href": "https://gooberw.github.io/portfolio"
+}
+```
