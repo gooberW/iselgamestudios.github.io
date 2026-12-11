@@ -7,6 +7,8 @@ O site foi recontruído em React e, por isso, é mais fácil adicionar conteúdo
 - Instalar o vite [`npm install vite`]
 - Instalar o Router [`npm install react-router-dom`]
 
+Para começar a desenvolver, correr `npm run dev` no terminal.
+
 ## Deploy
 
 Para enviar as mudanças para o github e atualziar o site, correr `npm run deploy` no terminal.
