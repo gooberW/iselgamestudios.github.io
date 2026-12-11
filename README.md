@@ -7,6 +7,10 @@ O site foi recontruído em React e, por isso, é mais fácil adicionar conteúdo
 - Instalar o vite [`npm install vite`]
 - Instalar o Router [`npm install react-router-dom`]
 
+## Deploy
+
+Para enviar as mudanças para o github e atualziar o site, correr `npm run deploy` no terminal.
+
 ## Eventos
 
 Para adicionar um evento, basta adicionar uma entrada no ficheiro `data/events.json`, que segue a seguinte estrutura:
